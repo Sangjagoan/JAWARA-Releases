@@ -1,0 +1,11 @@
+{
+  "app": "JAWARA",
+  "device": "ESP32-WROOM-DA",
+  "version": "0.0.0-dev",
+  "versionCode": 0,
+  "releaseTag": "",
+  "firmwareUrl": "",
+  "sha256": "",
+  "mandatory": false,
+  "releaseNotes": "JAWARA ESP32 firmware"
+}
