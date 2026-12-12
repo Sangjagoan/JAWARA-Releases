@@ -5,7 +5,7 @@
   "versionCode": 2,
   "releaseTag": "v1.0.1",
   "firmwareUrl": "https://github.com/Sangjagoan/JAWARA-Releases/releases/download/v1.0.1/firmware.bin",
-  "sha256": "ISI_SHA256_FIRMWARE_64_KARAKTER",
+  "sha256": "DCBF581ABAD4957F0B875300B61DF576ADD55B7AC8611ADAE4BE2DFD2BE51D09",
   "releaseNotes": "Perbaikan sistem dan peningkatan stabilitas.",
   "mandatory": false
 }
