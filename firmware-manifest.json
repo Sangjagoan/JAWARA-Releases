@@ -2,10 +2,10 @@
   "app": "JAWARA",
   "device": "ESP32-WROOM-DA",
   "version": "1.0.1",
-  "versionCode": 1,
+  "versionCode": 001,
   "releaseTag": "v1.0.1",
   "firmwareUrl": "https://github.com/Sangjagoan/JAWARA-Releases/releases/download/v1.0.1/HeadLampFullDevicelBLE.ino.bin",
-  "sha256": "A006E8027E4E63D734994741650EE36F6E84B53869A295CC8CE2EB958877B057",
+  "sha256": "BA0D7C24EED6F6C186C2B6AE38EDC6F7CF08B6D3311CC2004A4064F9EE4E8DCB",
   "releaseNotes": "Perbaikan sistem dan peningkatan stabilitas.",
   "mandatory": false
 }
