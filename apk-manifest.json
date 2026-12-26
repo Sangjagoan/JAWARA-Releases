@@ -1,8 +1,8 @@
 {
   "app": "JAWARA",
   "packageName": "com.jawara.jawara",
-  "versionName": "1.1.1",
-  "versionCode": 3,
+  "versionName": "1.1.2",
+  "versionCode": 4,
   "releaseTag": "Android_Apk",
   "apk": "JAWARA.apk",
   "sha256": "8341053A7B331991586B67FD47BD2BD935F23C480439F00B3EE94677A60E2066",
