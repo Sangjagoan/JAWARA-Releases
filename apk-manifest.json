@@ -1,11 +1,11 @@
 {
   "app": "JAWARA",
   "packageName": "com.jawara.jawara",
-  "versionName": "1.1.2",
-  "versionCode": 3,
+  "versionName": "1.0.1",
+  "versionCode": 2,
   "releaseTag": "Android_Apk",
   "apk": "JAWARA.apk",
-  "sha256": "326269E055106441AA64BD05296513A1A5A1D815417F781D10FED8DC71EF8CAF",
+  "sha256": "59913A2E39C87DCBBDA13ED6535FB6A587B6364FC64BA94A31928422ABDC4118",
   "certificateSha256": "3623d6e5f98c7ff1ae2691325e11c6790509d91f92397e4016de41097ec950ed",
   "mandatory": false,
   "releaseNotes": "Perbaikan sistem dan peningkatan stabilitas."
