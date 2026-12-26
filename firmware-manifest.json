@@ -5,7 +5,7 @@
   "versionCode": 2,
   "releaseTag": "v1.0.1",
   "firmwareUrl": "https://github.com/Sangjagoan/JAWARA-Releases/releases/download/Firmware/HeadLampFullDevicelBLE.ino.bin",
-  "sha256": "921CBFA124F41D48985E6BE387009613DA6341C339CE6EAA42074CF84E5B69A8",
+  "sha256": "1E4BF9D61141609FCAB680F79D76FBC0D02B452416EABD20A7607EFB75E5209E",
   "releaseNotes": "Perbaikan sistem dan peningkatan stabilitas.",
   "mandatory": false
 }
