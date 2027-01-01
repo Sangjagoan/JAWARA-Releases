@@ -5,7 +5,7 @@
   "versionCode": 3,
   "releaseTag": "Android_Apk",
   "apk": "JAWARA.apk",
-  "sha256": "59913A2E39C87DCBBDA13ED6535FB6A587B6364FC64BA94A31928422ABDC4118",
+  "sha256": "D6954FCD4E6E98736D9CD88F1135CE4E9551AB273E35E933D7626E65CD546CE6",
   "certificateSha256": "3623d6e5f98c7ff1ae2691325e11c6790509d91f92397e4016de41097ec950ed",
   "mandatory": false,
   "releaseNotes": "Perbaikan sistem dan peningkatan stabilitas."
